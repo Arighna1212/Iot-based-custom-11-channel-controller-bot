@@ -88,12 +88,3 @@ This project is licensed under the **MIT License**.
 See the [LICENSE](LICENSE) file for more details.
 
 ---
-
-## 🔧 Developed By
-
-**Arijit Dutta**  
-📅 **Last Updated:** March 21, 2025
-
-<p align="left">
-  <img src="images/img1.png" alt="Team Member Image" width="400">
-</p>
