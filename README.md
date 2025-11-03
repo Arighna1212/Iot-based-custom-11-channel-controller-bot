@@ -1,25 +1,3 @@
-# 🤖 KSHITIJ 2025 BOTS
-# Showcased two robots: **Sand Rover** & **Droid Blitz**
-<p align="center">
-  <a href="LICENSE">
-    <img src="https://img.shields.io/github/license/ArijitDutta96395/Kshitij-2024-bots" alt="License">
-  </a>
-  <img src="https://img.shields.io/github/repo-size/ArijitDutta96395/Kshitij-2024-bots" alt="Repo Size">
-  <img src="https://img.shields.io/github/last-commit/ArijitDutta96395/Kshitij-2024-bots" alt="Last Commit">
-  <img src="https://img.shields.io/github/stars/ArijitDutta96395/Kshitij-2024-bots?style=social" alt="Stars">
-  <img src="https://img.shields.io/github/forks/ArijitDutta96395/Kshitij-2024-bots?style=social" alt="Forks">
-</p>
-
----
-
-## 🏆 Achievements
-
-- ✅ SandRover achieved 31st Position in **KSHITIJ 2025 at IIT Kharagpur** also featured in IIT KGP_Clicks.
-- ✅ Droid Blitz acheived 12th Position.
-- ✅ Designed in-house with custom controllers and wireless modules.
-
----
-
 ## ⚙️ Projects Overview
 
 ### 1️⃣ **Sand Rover – Rugged Load Transporter for Uneven Terrain**
